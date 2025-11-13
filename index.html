@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brayan Myers - La Historia Interactiva</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Imagen de fondo con el hombre -->
+        <div class="background">
+            <img id="backgroundImage" src="caminos.jpg" alt="Brayan Myers">
+        </div>
+
+        <!-- Confeti para el final cómico -->
+        <div id="confetti-container" class="confetti-container"></div>
+
+        <!-- Calavera para otros finales -->
+        <div id="skull-overlay" class="skull-overlay">
+            <div class="skull">☠</div>
+        </div>
+
+        <!-- Contenedor de historia -->
+        <div class="story-container">
+            <!-- Texto de la historia -->
+            <div class="story-text">
+                <p id="storyContent">Brayan Myers despierta en la playa</p>
+            </div>
+
+            <!-- Caminos disponibles (posicionados sobre la imagen) -->
+            <div class="paths-container">
+                <div class="path left-path" id="leftPath">
+                    <span class="path-label">◀ IZQUIERDA</span>
+                    <p id="leftPathText">Recuerda que quizo nadar en la playa de noche</p>
+                </div>
+                <div class="path right-path" id="rightPath">
+                    <span class="path-label">DERECHA ▶</span>
+                    <p id="rightPathText">No recuerda como llegó ahi</p>
+                </div>
+            </div>
+
+            <!-- Indicadores de control -->
+            <div class="controls-hint">
+                <p>← Izquierda  |  Derecha →  |  <span class="restart-key">R</span> Reiniciar</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
