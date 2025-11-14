@@ -656,6 +656,7 @@ function updateDisplay() {
                     <p id="rightPathText">${node.right.text}</p>
                 </div>
             `;
+            attachPathClicks();
         } else if (hasLeft && !hasRight) {
             // Solo opción izquierda
             pathsContainer.innerHTML = `
@@ -668,6 +669,7 @@ function updateDisplay() {
                     <p id="rightPathText">Reiniciar Juego</p>
                 </div>
             `;
+            attachPathClicks();
         } else if (!hasLeft && hasRight) {
             // Solo opción derecha
             pathsContainer.innerHTML = `
@@ -680,7 +682,25 @@ function updateDisplay() {
                     <p id="rightPathText">${node.right.text}</p>
                 </div>
             `;
+            attachPathClicks();
         }
+    }
+}
+
+// Adjuntar manejadores de click/tap a las opciones después de renderizar
+function attachPathClicks() {
+    const leftEl = document.getElementById('leftPath');
+    const rightEl = document.getElementById('rightPath');
+
+    if (leftEl) {
+        leftEl.style.cursor = 'pointer';
+        leftEl.onclick = () => selectPath('left');
+        leftEl.ontouchstart = (e) => { e.preventDefault(); selectPath('left'); };
+    }
+    if (rightEl) {
+        rightEl.style.cursor = 'pointer';
+        rightEl.onclick = () => selectPath('right');
+        rightEl.ontouchstart = (e) => { e.preventDefault(); selectPath('right'); };
     }
 }
 
