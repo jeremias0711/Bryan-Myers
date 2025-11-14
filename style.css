@@ -326,6 +326,70 @@ body {
     }
 }
 
+/* Mensaje de la casa */
+.house-message {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.9);
+    z-index: 10;
+    pointer-events: none;
+    animation: fadeInHouse 0.5s ease-in-out;
+    border: 3px solid #ffd700;
+    border-radius: 15px;
+    padding: 40px;
+    max-width: 600px;
+    text-align: center;
+}
+
+.house-message.active {
+    display: flex;
+}
+
+.house-message p {
+    font-size: 32px;
+    color: #ffd700;
+    font-weight: bold;
+    text-shadow: 0 0 20px rgba(255, 215, 0, 0.8);
+    line-height: 1.6;
+}
+
+@keyframes fadeInHouse {
+    from {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1);
+    }
+}
+
+/* Marcador de puntos */
+.score-display {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    background: rgba(0, 0, 0, 0.85);
+    border: 2px solid #ffd700;
+    border-radius: 10px;
+    padding: 15px 25px;
+    z-index: 4;
+    font-size: 18px;
+    font-weight: bold;
+    color: #ffd700;
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.6);
+}
+
+#score {
+    color: #ffff00;
+    font-size: 20px;
+}
+
 /* Responsive */
 @media (max-width: 768px) {
     .paths-container {

@@ -1,0 +1,494 @@
+:: StoryTitle
+Brayan Myers
+
+
+:: StoryData
+{
+  "ifid": "57C6DB0C-985F-4390-B40B-0D1C6E9762D9",
+  "format": "Harlowe",
+  "format-version": "3.3.9",
+  "start": "Untitled Passage",
+  "zoom": 0.3
+}
+
+
+:: \ Encuentra unas prendas viejas entre las rocas y se las pone sin dudar. {"position":"2950,6000","size":"100,100"}
+[[Las prendas tienen hongos]]
+[[Las prendas están podridas]]
+
+
+:: \ Encuentra unas vayas rojas en el suelo {"position":"3600,3950","size":"100,100"}
+[[Las come sin pensarlo]]
+[[Las frota contra su piel]]
+
+
+:: Al arrojarlo ve un barco a lo lejos {"position":"3925,950","size":"100,100"}
+[[No puede hacer señales de ayuda sin celular]]
+[[Empieza a gritar]]
+
+
+:: Al arrojarlo ve un helicoptero a lo lejos {"position":"3900,750","size":"100,100"}
+[[No puede hacer señales de ayuda sin celular]]
+[[Empieza a gritar]]
+
+
+:: Al verla desconfia {"position":"4325,3700","size":"100,100"}
+[[No la come y con el tiempo llega a su casa]]
+[[Decide comersela]] 
+
+
+:: Amaneció con ropa {"position":"1525,3325","size":"100,100"}
+[[Fue a buscar comida]]
+[[Busca su auto]]
+
+
+:: Amaneció sin ropa {"position":"1525,3525","size":"100,100"}
+[[Busca ropa]]
+[[Se cubre con una hoja de palma]]
+
+
+:: Busca alguien que lo pueda guiar {"position":"1525,2100","size":"100,100"}
+[[No encuentra a nadie ]]
+[[Encuentra a alguien]]
+
+
+:: Busca ropa {"position":"2675,5175","size":"100,100"}
+[[Encuentra una camiseta tirada en la arena y se la pone sin mirar ]]
+[[ Encuentra unas prendas viejas entre las rocas y se las pone sin dudar.]]
+
+
+:: Busca su auto {"position":"2975,3200","size":"100,100"}
+[[Lo encuentra parqueado pero sin gasolina]]
+[[No lo encuentra]]
+
+
+:: Busca su celular {"position":"1650,1450","size":"100,100"}
+[[Encuentra uno pero no es el suyo]]
+[[Lo encuetra pero está descargado]]
+
+
+:: Camina hacia el Sur {"position":"4000,1975","size":"100,100"}
+[[Llega a korea de Sur]]
+[[Llega a una cueva]]
+
+
+:: Camina hacia el norte {"position":"4050,1625","size":"100,100"}
+[[Llega a Korea del norte]]
+[[LLega a una cueva]]
+
+
+:: Camina y el calor lo agobia {"position":"3475,4900","size":"100,100"}
+[[Después de muchos dias muere ensolado]] 
+[[En ese momento siente un fuerte dolor de estómago y termina vomitando conejitos]] 
+
+
+:: Corre hacia ella emocionado {"position":"4100,3775","size":"100,100"}
+[[Decide comersela]] 
+[[Decide guardarla]]
+
+
+:: Corre hacia ella inseguro {"position":"3875,3550","size":"100,100"}
+[[Al verla desconfia]]
+[[Decide comersela]]
+
+
+:: Cree que es una broma {"position":"3825,25","size":"100,100"}
+[[Después de muchos dias muere deshidratado]] 
+[[Después de muchos dias muere ensolado]] 
+
+
+:: Decide caminar sin rumbo {"position":"4025,350","size":"100,100"}
+[[Después de muchos dias muere deshidratado]] 
+[[Logra encontrar civilización]]
+
+
+:: Decide comersela {"position":"4400,3475","size":"100,100"}
+[[Muere intoxicado]] 
+[[En ese momento siente un fuerte dolor de estómago y termina vomitando conejitos]] 
+
+
+:: Decide guardarla {"position":"4350,3850","size":"100,100"}
+[[En ese momento siente un fuerte dolor de estómago y termina vomitando conejitos]] 
+[[No la come y con el tiempo llega a su casa]] 
+
+
+:: Decide irse a pie {"position":"4175,2775","size":"100,100"}
+[[Después de muchos dias muere deshidratado]]
+[[Después de muchos dias muere ensolado]] 
+
+
+:: Decide seguir desnudo {"position":"3425,4325","size":"100,100"}
+[[Encuentra personas]]
+[[Después de muchos dias muere ensolado]] 
+
+
+:: Después de muchos dias muere deshidratado {"position":"4625,2700","size":"100,100"}
+.
+
+
+:: Después de muchos dias muere ensolado {"position":"4625,2900","size":"100,100"}
+.
+
+
+:: El oso lo mata {"position":"4975,1950","size":"100,100"}
+.
+
+
+:: El sordo se defiende y lo mata {"position":"4425,2350","size":"100,100"}
+.
+
+
+:: El viento se lleva su hoja {"position":"3225,4450","size":"100,100"}
+[[Decide seguir desnudo]]
+[[Se cubre con un pez muerto]]
+
+
+:: Empieza a gritar {"position":"4200,950","size":"100,100"}
+[[No lo escuchan]]
+[[Lo escuchan]]
+
+
+:: En ese momento siente un fuerte dolor de estómago y termina vomitando conejitos {"position":"5775,2075","size":"100,100"}
+.
+
+
+:: En la cueva hay un auto {"position":"4675,2000","size":"100,100"}
+[[Lo enciende y va hacia su casa]]
+[[En ese momento siente un fuerte dolor de estómago y termina vomitando conejitos]] 
+
+
+:: En la cueva hay un oso {"position":"4675,1850","size":"100,100"}
+[[En ese momento siente un fuerte dolor de estómago y termina vomitando conejitos]] 
+[[El oso lo mata]]
+
+
+:: Encuentra a alguien {"position":"2875,2275","size":"100,100"}
+[[La persona que encuentra es sorda]]
+[[La persona que encuentra es ciega]]
+
+
+:: Encuentra civiles y va hacia ellos {"position":"4525,1400","size":"100,100"}
+[[Lo ayudan y logra volver a su casa]] 
+[[En ese momento siente un fuerte dolor de estómago y termina vomitando conejitos]] 
+
+
+:: Encuentra militares y va hacia ellos {"position":"4500,1700","size":"100,100"}
+[[Lo creen loco y lo arrojan al mar]]
+[[En ese momento siente un fuerte dolor de estómago y termina vomitando conejitos]] 
+
+
+:: Encuentra personas {"position":"3550,4450","size":"100,100"}
+[[Lo creen loco y lo arrojan al mar]]
+[[Lo ayudan y logra volver a su casa]]
+
+
+:: Encuentra un cargador tirado {"position":"3725,1175","size":"100,100"}
+[[Encuentra una papa tirada e intenta cargarlo con ella]]
+[[Intenta cargar el celular usando el agua del mar]]
+
+
+
+:: Encuentra una bici {"position":"3925,3275","size":"100,100"}
+[[La usa y llega a una casa]] 
+[[No la usa y muere deshidratado]] 
+
+
+:: Encuentra una camiseta tirada en la arena y se la pone sin mirar\  {"position":"3075,5375","size":"100,100"}
+[[La camiseta tiene hongos]]
+[[La camiseta tiene un pulpo venenoso]]
+
+
+:: Encuentra una papa tirada e intenta cargarlo con ella {"position":"4150,1325","size":"100,100"}
+[[No funciona y explota]]
+[[En ese momento siente un fuerte dolor de estómago y termina vomitando conejitos]] 
+
+
+:: Encuentra una patineta {"position":"3925,3125","size":"100,100"}
+[[La usa y llega a una casa]]
+[[No la usa y muere deshidratado]]
+
+
+:: Encuentra uno pero no es el suyo {"position":"2875,700","size":"100,100"}
+[[Lo logra desbloquear]]
+[[Llama a emergencias]]
+
+
+:: Fue a buscar comida {"position":"3125,3775","size":"100,100"}
+[[Ve un resplandor a lo lejos, como si fuera una fruta brillante]]
+[[ Encuentra unas vayas rojas en el suelo]]
+
+
+:: Intenta cargar el celular usando el agua del mar {"position":"4075,1125","size":"100,100"}
+[[No funciona y explota]]
+[[En ese momento siente un fuerte dolor de estómago y termina vomitando conejitos]] 
+
+
+:: Intenta comunicarse pero no le entiende {"position":"3850,2225","size":"100,100"}
+[[Por la deseperación, ataca al sordo]]
+[[La persona sale corriendo]]
+
+
+:: Intenta hacer combustible con botellas platicas {"position":"4225,3000","size":"100,100"}
+[[No lo logra]]
+[[Lo logra]]
+
+
+:: LLega a una cueva {"position":"4225,1700","size":"100,100"}
+[[En la cueva hay un oso]]
+[[En la cueva hay un auto]]
+
+
+:: La camiseta tiene hongos {"position":"3350,5550","size":"100,100"}
+[[Muere intoxicado]] 
+[[En ese momento siente un fuerte dolor de estómago y termina vomitando conejitos]] 
+
+
+:: La camiseta tiene un pulpo venenoso {"position":"3325,5250","size":"100,100"}
+[[Muere intoxicado]] 
+[[En ese momento siente un fuerte dolor de estómago y termina vomitando conejitos]] 
+
+
+:: La persona lo ayuda y lo lleva a su casa {"position":"4225,2475","size":"100,100"}
+.
+
+
+:: La persona lo ayuda y lo lleva con la policia {"position":"4300,2625","size":"100,100"}
+.
+
+
+:: La persona que encuentra es ciega {"position":"3375,2600","size":"100,100"}
+[[Se va]]
+[[En ese momento siente un fuerte dolor de estómago y termina vomitando conejitos]] 
+
+
+:: La persona que encuentra es sorda {"position":"3525,2175","size":"100,100"}
+[[Intenta comunicarse pero no le entiende]]
+[[Logra comunicarse por medio de señas]]
+
+
+:: La persona sale corriendo {"position":"4050,2350","size":"100,100"}
+[[Después de muchos dias muere deshidratado]] 
+[[Después de muchos dias muere ensolado]] 
+
+
+:: La usa y llega a una casa {"position":"4175,3175","size":"100,100"}
+[[Lo ayudan y logra volver a su casa]] 
+[[En ese momento siente un fuerte dolor de estómago y termina vomitando conejitos]] 
+
+
+:: Las come sin pensarlo {"position":"3875,4150","size":"100,100"}
+[[En ese momento siente un fuerte dolor de estómago y termina vomitando conejitos]] 
+[[Muere intoxicado]]
+
+
+:: Las frota contra su piel {"position":"3850,3975","size":"100,100"}
+[[Le da alergia y las bota]]
+[[En ese momento siente un fuerte dolor de estómago y termina vomitando conejitos]] 
+
+
+:: Las prendas están podridas {"position":"3225,5900","size":"100,100"}
+[[Le da gangrena y muere]] [[En ese momento siente un fuerte dolor de estómago y termina vomitando conejitos]] 
+
+
+:: Las prendas tienen hongos {"position":"3275,6200","size":"100,100"}
+[[Muere intoxicado]] [[En ese momento siente un fuerte dolor de estómago y termina vomitando conejitos]] 
+
+
+:: Le contesta un hombre {"position":"3500,75","size":"100,100"}
+[[Cree que es una broma]]
+[[Le pide su ubicación]]
+
+
+:: Le da alergia y las bota {"position":"4100,3900","size":"100,100"}
+[[No la come y con el tiempo llega a su casa]] 
+[[No la come y con el tiempo llega a su casa]] 
+
+
+:: Le da gangrena y muere {"position":"3850,4750","size":"100,100"}
+.
+
+
+:: Le pide su ubicación {"position":"3825,225","size":"100,100"}
+[[Después de muchos dias muere deshidratado]] 
+[[Después de muchos dias muere ensolado]] 
+
+
+:: Llama a emergencias {"position":"3250,150","size":"100,100"}
+[[Le contesta un hombre]]
+[[le contesta una mujer]]
+
+
+:: Llega a Korea del norte {"position":"4225,1525","size":"100,100"}
+[[Encuentra civiles y va hacia ellos]]
+[[Encuentra militares y va hacia ellos]]
+
+
+:: Llega a korea de Sur {"position":"4275,1950","size":"100,100"}
+[[Encuentra civiles y va hacia ellos]] [[Encuentra militares y va hacia ellos]] 
+
+
+:: Llega a una cueva {"position":"4275,2225","size":"100,100"}
+[[En la cueva hay un oso]] 
+[[En la cueva hay un auto]] 
+
+
+:: Lo arroja al mar {"position":"3750,750","size":"100,100"}
+[[Al arrojarlo ve un barco a lo lejos]]
+[[Al arrojarlo ve un helicoptero a lo lejos]]
+
+
+:: Lo ayudan y logra volver a su casa {"position":"3800,4375","size":"100,100"}
+.
+
+
+:: Lo creen loco y lo arrojan al mar {"position":"3775,4550","size":"100,100"}
+[[Muere ahogado]]
+[[En ese momento siente un fuerte dolor de estómago y termina vomitando conejitos]] 
+
+
+:: Lo enciende y va hacia su casa {"position":"4975,2075","size":"100,100"}
+.
+
+
+:: Lo encuentra parqueado pero sin gasolina {"position":"4000,2825","size":"100,100"}
+[[Intenta hacer combustible con botellas platicas]]
+[[Decide irse a pie]]
+
+
+:: Lo encuetra pero está descargado {"position":"2900,1075","size":"100,100"}
+[[Encuentra un cargador tirado]]
+[[Lo arroja al mar]]
+
+
+:: Lo escuchan {"position":"4675,825","size":"100,100"}
+[[Lo recogen y lo llevan a su casa]]
+[[En ese momento siente un fuerte dolor de estómago y termina vomitando conejitos]] 
+
+
+:: Lo logra {"position":"4625,3050","size":"100,100"}
+[[En ese momento siente un fuerte dolor de estómago y termina vomitando conejitos]] 
+[[Lo enciende y va hacia su casa]] 
+
+
+:: Lo logra desbloquear {"position":"3250,475","size":"100,100"}
+[[Tiene poca bateria]]
+[[No tiene señal]]
+
+
+:: Lo recogen y lo llevan a su casa {"position":"4925,800","size":"100,100"}
+.
+
+
+:: Logra comunicarse por medio de señas {"position":"3725,2575","size":"100,100"}
+[[La persona lo ayuda y lo lleva a su casa]]
+[[La persona lo ayuda y lo lleva con la policia]]
+
+
+:: Logra encontrar civilización {"position":"4375,350","size":"100,100"}
+[[En ese momento siente un fuerte dolor de estómago y termina vomitando conejitos]] 
+
+
+
+:: Muere ahogado {"position":"4025,4500","size":"100,100"}
+.
+
+
+:: Muere intoxicado {"position":"4150,4150","size":"100,100"}
+.
+
+
+:: Muere por la explosion {"position":"4800,1150","size":"100,100"}
+.
+
+
+:: No encuentra a nadie\  {"position":"3750,1575","size":"100,100"}
+[[Camina hacia el norte]]
+[[Camina hacia el Sur]]
+
+
+:: No funciona y explota {"position":"4475,1100","size":"100,100"}
+[[Muere por la explosion]]
+[[En ese momento siente un fuerte dolor de estómago y termina vomitando conejitos]] 
+
+
+:: No la come y con el tiempo llega a su casa {"position":"4525,3725","size":"100,100"}
+.
+
+
+:: No la usa y muere deshidratado {"position":"4175,3300","size":"100,100"}
+.
+
+
+:: No lo encuentra {"position":"3350,3400","size":"100,100"}
+[[Encuentra una bici]]
+[[Encuentra una patineta]]
+
+
+:: No lo escuchan {"position":"4700,1000","size":"100,100"}
+[[Después de muchos dias muere deshidratado]] 
+[[Después de muchos dias muere ensolado]] 
+
+
+:: No lo logra {"position":"4625,3225","size":"100,100"}
+[[Después de muchos dias muere deshidratado]] 
+[[Después de muchos dias muere ensolado]] 
+
+
+:: No puede hacer señales de ayuda sin celular {"position":"4200,800","size":"100,100"}
+[[Después de muchos dias muere deshidratado]] 
+[[Después de muchos dias muere ensolado]] 
+
+
+:: No recuerda como llegó ahi {"position":"1325,2000","size":"100,100"}
+[[Busca alguien que lo pueda guiar]]
+[[Busca su celular]]
+
+
+:: No tiene señal {"position":"3725,400","size":"100,100"}
+[[Decide caminar sin rumbo]]
+[[En ese momento siente un fuerte dolor de estómago y termina vomitando conejitos]]
+
+
+:: Por la deseperación, ataca al sordo {"position":"4050,2200","size":"100,100"}
+[[El sordo se defiende y lo mata]]
+[[En ese momento siente un fuerte dolor de estómago y termina vomitando conejitos]] 
+
+
+:: Recuerda que quizo nadar en la playa de noche {"position":"1325,3425","size":"100,100"}
+[[Amaneció sin ropa]]
+[[Amaneció con ropa]]
+
+
+:: Se cubre con un pez muerto {"position":"3550,4675","size":"100,100"}
+[[Le da gangrena y muere]]
+[[En ese momento siente un fuerte dolor de estómago y termina vomitando conejitos]] 
+
+
+:: Se cubre con una hoja de palma {"position":"2725,4375","size":"100,100"}
+[[El viento se lleva su hoja]]
+[[Camina y el calor lo agobia]]
+
+
+:: Se va {"position":"3375,2725","size":"100,100"}
+[[Después de muchos dias muere deshidratado]] [[Después de muchos dias muere ensolado]] 
+
+
+:: Tiene poca bateria {"position":"3500,600","size":"100,100"}
+
+
+
+:: Untitled Passage {"position":"925,2725","size":"100,100"}
+Brayan Myers despierta en la playa
+
+[[Recuerda que quizo nadar en la playa de noche]]
+[[No recuerda como llegó ahi]]
+
+
+:: Ve un resplandor a lo lejos, como si fuera una fruta brillante {"position":"3575,3750","size":"100,100"}
+[[Corre hacia ella emocionado]]
+[[Corre hacia ella inseguro]]
+
+
+:: le contesta una mujer {"position":"3475,225","size":"100,100"}
+[[Cree que es una broma]]
+[[Le pide su ubicación]]
